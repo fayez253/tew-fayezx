@@ -25,7 +25,7 @@ pages; TikTok Developer needs a public HTTPS URL.
 
 ### Option 1 - GitHub Pages
 
-1. Create a public repository, for example `tew-fayezx-legal`.
+1. Create a public repository, for example `tew-fayezx`.
 2. Upload the **contents** of this `website` folder (not the folder itself).
 3. Open the repository settings -> **Pages**.
 4. Deploy from branch `main`, folder `/ (root)`.
@@ -34,7 +34,7 @@ pages; TikTok Developer needs a public HTTPS URL.
 No Git installed? Use the GitHub website:
 
 1. Sign in at <https://github.com> and click **New repository**.
-2. Name it `tew-fayezx-legal`, choose **Public**, click **Create repository**.
+2. Name it `tew-fayezx`, choose **Public**, click **Create repository**.
 3. Click **uploading an existing file**.
 4. Open the `website` folder in File Explorer, select `index.html`,
    `privacy.html`, `terms.html`, `css`, `js`, `assets`, `_headers` and
@@ -44,13 +44,16 @@ No Git installed? Use the GitHub website:
    branch `main`, folder `/ (root)`, then **Save**.
 7. Wait a minute, then open the URLs in an incognito window.
 
-The URLs will look like:
+The site is published at:
 
 ```text
-https://USERNAME.github.io/tew-fayezx-legal/
-https://USERNAME.github.io/tew-fayezx-legal/privacy.html
-https://USERNAME.github.io/tew-fayezx-legal/terms.html
+https://fayez253.github.io/tew-fayezx/
+https://fayez253.github.io/tew-fayezx/privacy.html
+https://fayez253.github.io/tew-fayezx/terms.html
 ```
+
+The repository is <https://github.com/fayez253/tew-fayezx>. If you publish from
+another account, replace `fayez253` with your GitHub username.
 
 ### Option 2 - Netlify Drop
 
@@ -71,9 +74,9 @@ Use the public URLs in the TikTok Developer app:
 
 | Field | URL |
 |---|---|
-| Website URL | `https://YOUR-SITE/` |
-| Terms of Service URL | `https://YOUR-SITE/terms.html` |
-| Privacy Policy URL | `https://YOUR-SITE/privacy.html` |
+| Website URL | `https://fayez253.github.io/tew-fayezx/` |
+| Terms of Service URL | `https://fayez253.github.io/tew-fayezx/terms.html` |
+| Privacy Policy URL | `https://fayez253.github.io/tew-fayezx/privacy.html` |
 
 The redirect URI for Login Kit remains:
 
