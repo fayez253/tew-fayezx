@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — TEW FayezX</title>
+    <meta
+      name="description"
+      content="How TEW FayezX handles TikTok account data, local settings, statistics and encrypted tokens."
+    />
+    <meta name="theme-color" content="#060912" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <link rel="icon" href="assets/favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" href="assets/tew-fayezx-icon.png" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="index.html" aria-label="TEW FayezX home">
+          <img src="assets/tew-fayezx-icon.png" alt="" width="42" height="42" />
+          <span>TEW <strong>FayezX</strong></span>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="privacy.html" aria-current="page">Privacy</a>
+          <a href="terms.html">Terms</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-hero wrap">
+        <span class="eyebrow">Legal</span>
+        <h1>Privacy Policy</h1>
+        <p class="lead">
+          How TEW FayezX handles your TikTok account and the data stored by the Windows
+          application.
+        </p>
+        <p class="meta">Last updated: December 9, 2026</p>
+      </section>
+
+      <div class="wrap legal-layout">
+        <aside class="toc" aria-label="On this page">
+          <strong>On this page</strong>
+          <a href="#overview">Overview</a>
+          <a href="#information">Information we access</a>
+          <a href="#use">How we use it</a>
+          <a href="#storage">Storage and sharing</a>
+          <a href="#retention">Retention and deletion</a>
+          <a href="#security">Security</a>
+          <a href="#third-parties">Third-party services</a>
+          <a href="#children">Children</a>
+          <a href="#choices">Your choices</a>
+          <a href="#changes">Changes</a>
+          <a href="#contact">Contact</a>
+        </aside>
+
+        <article class="legal-card">
+          <p class="callout">
+            <strong>Short version:</strong> TEW FayezX is a local Windows app. We do not
+            operate a server that collects your TikTok data. Your account link is stored on
+            your computer and encrypted with Windows DPAPI. We never receive your TikTok
+            password.
+          </p>
+
+          <section id="overview">
+            <h2>1. Overview</h2>
+            <p>
+              This Privacy Policy explains how TEW FayezX (&ldquo;the app&rdquo;,
+              &ldquo;we&rdquo;, &ldquo;us&rdquo;) handles information when you use the
+              Windows application and this website. It applies to the app and to the
+              account-linking and LIVE features described here.
+            </p>
+            <p>
+              TEW FayezX is designed to run locally. The app connects directly to
+              TikTok&rsquo;s official services for login and LIVE events; it does not send
+              your account data to a TEW FayezX server.
+            </p>
+          </section>
+
+          <section id="information">
+            <h2>2. Information we access</h2>
+            <p>
+              <strong>TikTok account information.</strong> When you choose to link your
+              TikTok account, TikTok&rsquo;s official OAuth page asks you to approve access.
+              With your approval, the app receives your TikTok account identifier
+              (<code>open_id</code>), username, display name, avatar URL, and OAuth access
+              and refresh tokens. The app does not receive your TikTok password.
+            </p>
+            <p>
+              <strong>LIVE event information.</strong> When you connect to a LIVE session,
+              the app processes public live events such as gifts, likes, shares and viewer
+              names so it can run challenges, update the game and display activity.
+            </p>
+            <p>
+              <strong>Local settings and statistics.</strong> The app stores your presets,
+              settings, scores and gift statistics on your computer so they are available
+              the next time you open it.
+            </p>
+          </section>
+
+          <section id="use">
+            <h2>3. How we use it</h2>
+            <ul>
+              <li>To link your TikTok account and show your <code>@username</code> in the app.</li>
+              <li>To connect to your TikTok LIVE session and process live events.</li>
+              <li>To run Tower Builder challenges and display scores and activity.</li>
+              <li>To keep you linked between app restarts and refresh the account link when needed.</li>
+              <li>To verify that the account returned by TikTok is the same account you linked.</li>
+            </ul>
+            <p>
+              We do not use your information for advertising, profiling or resale. The app
+              does not include third-party analytics or tracking SDKs.
+            </p>
+          </section>
+
+          <section id="storage">
+            <h2>4. Storage and sharing</h2>
+            <p>
+              Account data is stored locally in the app&rsquo;s data folder. The TikTok
+              account link, including the tokens, is stored in <code>account.oauth</code>
+              and encrypted with Windows Data Protection API (DPAPI). Settings and
+              statistics are stored in local files such as <code>config.json</code> and
+              <code>statistics.json</code>.
+            </p>
+            <p>
+              We do not sell, rent or share your account data. We do not upload it to a
+              TEW FayezX cloud service. The app communicates directly with TikTok&rsquo;s
+              official APIs and the LIVE service needed to receive events.
+            </p>
+            <p>
+              If you use the portable version, the data folder can be stored beside the
+              portable executable, for example on a USB drive. You are responsible for
+              protecting that drive and its contents.
+            </p>
+          </section>
+
+          <section id="retention">
+            <h2>5. Retention and deletion</h2>
+            <p>
+              The account link remains on your computer until you unlink the account.
+              <strong>Unlink TikTok account</strong> calls TikTok&rsquo;s revoke endpoint,
+              deletes the encrypted <code>account.oauth</code> file and stops the LIVE
+              session.
+            </p>
+            <p>
+              Settings and statistics remain on your computer after unlinking, so they are
+              available if you link the same account again. To remove all local data,
+              delete the app&rsquo;s data folder:
+            </p>
+            <ul>
+              <li><code>%APPDATA%\TEW FAYEZX</code> for the Setup build.</li>
+              <li>The <code>data</code> folder beside the portable executable for the portable build.</li>
+            </ul>
+            <p>
+              You can also revoke the app&rsquo;s access from your TikTok account settings.
+            </p>
+          </section>
+
+          <section id="security">
+            <h2>6. Security</h2>
+            <p>
+              The app uses TikTok OAuth with PKCE and a random state value. The saved
+              account link is protected with Windows DPAPI, which ties the encrypted data to
+              your Windows user account and computer. No password is stored.
+            </p>
+            <p>
+              No method of storage is completely secure. DPAPI helps protect the account
+              file from other Windows users and from copying it to another computer, but it
+              cannot protect against malware running with your Windows account.
+            </p>
+          </section>
+
+          <section id="third-parties">
+            <h2>7. Third-party services</h2>
+            <p>
+              The app uses TikTok&rsquo;s official services to authorize your account, read
+              your profile information and receive LIVE events. TikTok processes that data
+              under its own terms and privacy policy. TEW FayezX is an independent
+              application and is not affiliated with or endorsed by TikTok.
+            </p>
+          </section>
+
+          <section id="children">
+            <h2>8. Children</h2>
+            <p>
+              TEW FayezX is not directed to children under 13. You must meet TikTok&rsquo;s
+              minimum age requirements to use a TikTok account and its LIVE features.
+            </p>
+          </section>
+
+          <section id="choices">
+            <h2>9. Your choices</h2>
+            <ul>
+              <li>Unlink your TikTok account at any time from the Control Center.</li>
+              <li>Delete the app&rsquo;s data folder to remove local settings and statistics.</li>
+              <li>Revoke the app&rsquo;s access from your TikTok account settings.</li>
+            </ul>
+          </section>
+
+          <section id="changes">
+            <h2>10. Changes</h2>
+            <p>
+              We may update this Privacy Policy if the app&rsquo;s features or legal
+              requirements change. The latest version will be posted on this page with a
+              new &ldquo;Last updated&rdquo; date.
+            </p>
+          </section>
+
+          <section id="contact">
+            <h2>11. Contact</h2>
+            <p>
+              For privacy questions or data requests, contact:
+              <a href="mailto:azefayez13@gmail.com">azefayez13@gmail.com</a>.
+            </p>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="TEW FayezX home">
+            <img src="assets/tew-fayezx-icon.png" alt="" width="36" height="36" />
+            <span>TEW <strong>FayezX</strong></span>
+          </a>
+          <p>Interactive TikTok LIVE games for Windows.</p>
+        </div>
+        <div class="footer-links">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+          <a href="mailto:azefayez13@gmail.com">azefayez13@gmail.com</a>
+        </div>
+        <p class="fineprint">
+          &copy; <span data-year>2026</span> TEW FayezX. All rights reserved. TikTok is a
+          trademark of TikTok Ltd. TEW FayezX is not affiliated with or endorsed by TikTok.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
